@@ -1,0 +1,14 @@
+SLIP 11
+
+Q1 [15 M] (SADP): Write a java program to implement Adapter pattern to design Heart Model to Beat Model
+Q2 [15 M] (IoT) : Run python programs on Pi: a) light an LED b) two switches -> corresponding LEDs c) flash an LED with on/off time taken from a file
+Q3 [05 M] Viva
+
+How to run Q1:
+   cd Q1_SADP
+   javac HeartToBeatAdapter.java
+   java HeartToBeatAdapter
+
+How to run Q2:
+   cd Q2_IoT
+   python3 pi_gpio_led.py   (on Raspberry Pi)

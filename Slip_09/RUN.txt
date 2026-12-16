@@ -1,0 +1,13 @@
+SLIP 9
+
+Q1 [15 M] (SADP): Design simple HR Application using Spring Framework
+Q2 [15 M] (IoT) : Write python programs on Pi: a) Hello message with name b) sum, difference, product, division of two numbers c) word and character count of a string d) area of rectangle, triangle and circle
+Q3 [05 M] Viva
+
+How to run Q1:
+   cd Q1_SADP/HR_Spring_App
+   mvn compile exec:java
+
+How to run Q2:
+   cd Q2_IoT
+   python3 pi_python_basic.py   (on Raspberry Pi)

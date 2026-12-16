@@ -1,0 +1,13 @@
+SLIP 7
+
+Q1 [15 M] (SADP): Write a Java Program to implement undo command to test Ceiling fan
+Q2 [15 M] (IoT) : Write a program for LDR to vary the light intensity of LED using Arduino
+Q3 [05 M] Viva
+
+How to run Q1:
+   cd Q1_SADP
+   javac UndoCeilingFan.java
+   java UndoCeilingFan
+
+How to run Q2:
+   Open Q2_IoT/LDR_LED_Intensity/LDR_LED_Intensity.ino in Arduino IDE -> Select board & port -> Upload -> open Serial Monitor

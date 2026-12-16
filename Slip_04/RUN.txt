@@ -1,0 +1,13 @@
+SLIP 4
+
+Q1 [15 M] (SADP): Write a Java Program to implement Factory method for Pizza Store with createPizza(), orderPizza(), prepare(), bake(), cut(), box(). Use this to create variety of pizzas like NYStyleCheesePizza, ChicagoStyleCheesePizza etc.
+Q2 [15 M] (IoT) : Write a program to sense a finger when it is placed on the board Arduino
+Q3 [05 M] Viva
+
+How to run Q1:
+   cd Q1_SADP
+   javac PizzaStore.java
+   java PizzaStore
+
+How to run Q2:
+   Open Q2_IoT/Finger_Touch_Sensor/Finger_Touch_Sensor.ino in Arduino IDE -> Select board & port -> Upload -> open Serial Monitor

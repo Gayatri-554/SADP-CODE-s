@@ -1,0 +1,13 @@
+SLIP 2
+
+Q1 [15 M] (SADP): Write a Java Program to implement Singleton pattern for multithreading
+Q2 [15 M] (IoT) : Write a program to measure the distance using ultrasonic sensor and make LED blink using Arduino
+Q3 [05 M] Viva
+
+How to run Q1:
+   cd Q1_SADP
+   javac SingletonMultithreading.java
+   java SingletonMultithreading
+
+How to run Q2:
+   Open Q2_IoT/Ultrasonic_Distance_LED/Ultrasonic_Distance_LED.ino in Arduino IDE -> Select board & port -> Upload -> open Serial Monitor

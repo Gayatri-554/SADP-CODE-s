@@ -1,0 +1,4 @@
+Raspberry Pi is a small computer
+Python is easy
+
+Internet of Things with Arduino and Raspberry Pi

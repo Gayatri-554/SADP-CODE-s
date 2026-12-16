@@ -1,0 +1,13 @@
+SLIP 16
+
+Q1 [15 M] (SADP): Write a Java Program to implement Observer Design Pattern for number conversion (Decimal -> Hexadecimal, Octal, Binary)
+Q2 [15 M] (IoT) : Write a program to connect with the available Wi-Fi using Arduino
+Q3 [05 M] Viva
+
+How to run Q1:
+   cd Q1_SADP
+   javac ObserverNumberConversion.java
+   java ObserverNumberConversion
+
+How to run Q2:
+   Open Q2_IoT/WiFi_Connect/WiFi_Connect.ino in Arduino IDE -> Select board & port -> Upload -> open Serial Monitor

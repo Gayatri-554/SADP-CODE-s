@@ -1,0 +1,14 @@
+SLIP 19
+
+Q1 [15 M] (SADP): Write a Java Program to implement Factory method for Pizza Store with createPizza(), orderPizza(), prepare(), bake(), cut(), box(). Use this to create variety of pizzas like NYStyleCheesePizza, ChicagoStyleCheesePizza etc.
+Q2 [15 M] (IoT) : Start Raspberry Pi and execute various Linux commands in terminal: ls, cd, touch, mv, rm, man, mkdir, rmdir, tar, gzip, cat, more, less, ps, sudo, cron, chown, chgrp, ping etc.
+Q3 [05 M] Viva
+
+How to run Q1:
+   cd Q1_SADP
+   javac PizzaStore.java
+   java PizzaStore
+
+How to run Q2:
+   cd Q2_IoT
+   chmod +x pi_linux_commands.sh && ./pi_linux_commands.sh   (on Raspberry Pi)

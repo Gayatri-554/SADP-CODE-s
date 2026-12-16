@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+                           http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Departments -->
+    <bean id="deptHR" class="com.hr.Department">
+        <property name="deptId" value="10"/>
+        <property name="deptName" value="Human Resources"/>
+    </bean>
+
+    <bean id="deptIT" class="com.hr.Department">
+        <property name="deptId" value="20"/>
+        <property name="deptName" value="Information Technology"/>
+    </bean>
+
+    <!-- Employees -->
+    <bean id="emp1" class="com.hr.Employee">
+        <property name="empId" value="101"/>
+        <property name="name" value="Asha"/>
+        <property name="designation" value="HR Manager"/>
+        <property name="salary" value="65000"/>
+        <property name="department" ref="deptHR"/>
+    </bean>
+
+    <bean id="emp2" class="com.hr.Employee">
+        <property name="empId" value="102"/>
+        <property name="name" value="Rahul"/>
+        <property name="designation" value="Software Engineer"/>
+        <property name="salary" value="55000"/>
+        <property name="department" ref="deptIT"/>
+    </bean>
+
+    <bean id="emp3" class="com.hr.Employee">
+        <property name="empId" value="103"/>
+        <property name="name" value="Sneha"/>
+        <property name="designation" value="Recruiter"/>
+        <property name="salary" value="40000"/>
+        <property name="department" ref="deptHR"/>
+    </bean>
+
+    <!-- HR service: list of employees injected -->
+    <bean id="hrService" class="com.hr.HRService">
+        <property name="employees">
+            <list>
+                <ref bean="emp1"/>
+                <ref bean="emp2"/>
+                <ref bean="emp3"/>
+            </list>
+        </property>
+    </bean>
+</beans>

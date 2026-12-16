@@ -1,0 +1,13 @@
+SLIP 13
+
+Q1 [15 M] (SADP): Write a Java Program to implement an Adapter design pattern in mobile charger (Volt, Socket 120V, adapter for 3V, 12V, 120V) using Class Adapter
+Q2 [15 M] (IoT) : Write a program to measure the distance using ultrasonic sensor and make LED blink using Arduino
+Q3 [05 M] Viva
+
+How to run Q1:
+   cd Q1_SADP
+   javac ClassAdapterCharger.java
+   java ClassAdapterCharger
+
+How to run Q2:
+   Open Q2_IoT/Ultrasonic_Distance_LED/Ultrasonic_Distance_LED.ino in Arduino IDE -> Select board & port -> Upload -> open Serial Monitor
